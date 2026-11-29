@@ -1,0 +1,302 @@
+[
+  {
+    "review_id": "V001",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V002",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V003",
+    "judgment": "Not AI",
+    "note": "AI stands for annual incentive."
+  },
+  {
+    "review_id": "V004",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V005",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V006",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V007",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V008",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V009",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V010",
+    "judgment": "Not AI",
+    "note": "Exhibit number 10-AI. The next exhibit is 10-AJ."
+  },
+  {
+    "review_id": "V011",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V012",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V013",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V014",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V015",
+    "judgment": "Not AI",
+    "note": "The initials in the name of a director, Wayne A.I. Frederick."
+  },
+  {
+    "review_id": "V016",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V017",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V018",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V019",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V020",
+    "judgment": "Not AI",
+    "note": "Borderline case. The abbreviation appears as a product code in a list of cloud applications. The passage lists IT, security, compliance and asset management but does not define the code or connect it to artificial intelligence."
+  },
+  {
+    "review_id": "V021",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V022",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V023",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V024",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V025",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V026",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V027",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V028",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V029",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V030",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V031",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V032",
+    "judgment": "Not AI",
+    "note": "Borderline case. Avrio AI appears as a company name in a director’s biography. The passage describes no AI technology."
+  },
+  {
+    "review_id": "V033",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V034",
+    "judgment": "AI",
+    "note": "An optional AI module for a laser-cleaning robot. The passage also mentions “intelligent control.”"
+  },
+  {
+    "review_id": "V035",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V036",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V037",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V038",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V039",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V040",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V041",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V042",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V043",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V044",
+    "judgment": "AI",
+    "note": "The filing describes its partner as an AI biotechnology company. AI describes the company’s work."
+  },
+  {
+    "review_id": "V045",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V046",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V047",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V048",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V049",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V050",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V051",
+    "judgment": "AI",
+    "note": "Borderline case. The biography mentions service on the U.S. National Security Commission on Artificial Intelligence. The commission’s name explicitly refers to artificial intelligence."
+  },
+  {
+    "review_id": "V052",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V053",
+    "judgment": "AI",
+    "note": "Computer vision appears in a list of technology trends and is a field of AI."
+  },
+  {
+    "review_id": "V054",
+    "judgment": "AI",
+    "note": "The biography describes a company using AI to analyze its development pipeline. AI describes how the analysis is performed."
+  },
+  {
+    "review_id": "V055",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V056",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V057",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V058",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V059",
+    "judgment": "AI",
+    "note": ""
+  },
+  {
+    "review_id": "V060",
+    "judgment": "AI",
+    "note": ""
+  }
+]
